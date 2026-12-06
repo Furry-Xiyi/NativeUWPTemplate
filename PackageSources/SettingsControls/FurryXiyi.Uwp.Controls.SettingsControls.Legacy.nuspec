@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package>
+  <metadata>
+    <id>FurryXiyi.Uwp.Controls.SettingsControls.Legacy</id>
+    <version>8.2.251219</version>
+    <authors>.NET Foundation and FurryXiyi</authors>
+    <description>Local source package of CommunityToolkit SettingsCard adapted for classic UWP and WinUI 2.7.</description>
+    <license type="file">LICENSE.md</license>
+    <readme>README.md</readme>
+    <tags>UWP WinUI SettingsCard legacy</tags>
+  </metadata>
+  <files>
+    <file src="*.cs" target="src" />
+    <file src="Themes\*.xaml" target="src\Themes" />
+    <file src="FurryXiyi.Uwp.Controls.SettingsControls.Legacy.targets" target="build" />
+    <file src="LICENSE.md" target="" />
+    <file src="LOCAL-ADAPTATION.md" target="" />
+    <file src="README.md" target="" />
+  </files>
+</package>

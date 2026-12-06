@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NuspecFile>$(MSBuildThisFileDirectory)FurryXiyi.Uwp.Controls.SettingsControls.Legacy.nuspec</NuspecFile>
+    <NuspecBasePath>$(MSBuildThisFileDirectory)</NuspecBasePath>
+    <PackageOutputPath>$(MSBuildThisFileDirectory)..\..\LocalNuGet</PackageOutputPath>
+  </PropertyGroup>
+</Project>

@@ -1,0 +1,17 @@
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Condition="'$(TargetPlatformIdentifier)' == 'UAP'">
+    <Compile Include="$(MSBuildThisFileDirectory)..\src\*.cs">
+      <Link>ThirdParty\SettingsControls\%(Filename)%(Extension)</Link>
+    </Compile>
+    <Page Include="$(MSBuildThisFileDirectory)..\src\Themes\*.xaml">
+      <Link>Themes\%(Filename)%(Extension)</Link>
+      <TargetPath>Themes\%(Filename)%(Extension)</TargetPath>
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+  </ItemGroup>
+  <Target Name="ValidateLegacySettingsControlsPlatform" BeforeTargets="PrepareForBuild"
+          Condition="'$(TargetPlatformIdentifier)' != 'UAP'">
+    <Error Text="FurryXiyi.Uwp.Controls.SettingsControls.Legacy requires a classic UWP (UAP) C# project." />
+  </Target>
+</Project>
